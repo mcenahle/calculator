@@ -11,7 +11,6 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.7/js/bootstrap.min.js"></script>
 
     <link rel="stylesheet" href="styles/global.css" />
-    <script src="js/script.js"></script>
   </head>
   <body>
     <div class="container">
@@ -22,12 +21,53 @@
             <div class="input-group">
               <input
                 type="text"
+                id="result"
                 class="form-control"
                 placeholder="计算结果..."
                 style="border-radius: 4px"
                 readonly
               />
             </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-xs-3">
+            <button
+              type="button"
+              id="clear"
+              class="btn btn-danger btn-block col-lg-4"
+              data-toggle="modal"
+              data-target="#clearInputModal"
+            >
+              清空
+            </button>
+          </div>
+          <div class="col-xs-3">
+            <button
+              type="button"
+              id="reciprocal"
+              class="btn btn-default btn-block col-lg-4"
+            >
+              1/x
+            </button>
+          </div>
+          <div class="col-xs-3">
+            <button
+              type="button"
+              id="square"
+              class="btn btn-default btn-block col-lg-4"
+            >
+              x^2
+            </button>
+          </div>
+          <div class="col-xs-3">
+            <button
+              type="button"
+              id="division"
+              class="btn btn-default btn-block col-lg-4"
+            >
+              ÷
+            </button>
           </div>
         </div>
         <div class="row">
@@ -184,5 +224,52 @@
         </div>
       </div>
     </div>
+
+    <!-- 清空输入框模态框提示 -->
+    <div
+      class="modal fade"
+      id="clearInputModal"
+      tabindex="-1"
+      role="dialog"
+      aria-labelledby="clearInputModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <button
+              type="button"
+              class="close"
+              data-dismiss="modal"
+              aria-hidden="true"
+            >
+              &times;
+            </button>
+            <h4 class="modal-title" id="clearInputModalLabel">计算器</h4>
+          </div>
+          <div class="modal-body">是否清空输入框？</div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-default"
+              data-dismiss="modal"
+              style="width: 80px"
+            >
+              取消
+            </button>
+            <button
+              type="button"
+              class="btn btn-danger"
+              style="width: 120px"
+              onclick="removeInput()"
+              data-dismiss="modal"
+            >
+              确认
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
   </body>
+  <script src="js/script.js"></script>
 </html>

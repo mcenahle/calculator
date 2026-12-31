@@ -19,3 +19,12 @@
 .input-group {
   width: 100%;
 }
+
+.close:focus {
+  color: #000;
+  text-decoration: none;
+  cursor: pointer;
+  filter: alpha(opacity=50);
+  opacity: 0.5;
+  outline: 1px auto -webkit-focus-ring-color;
+}

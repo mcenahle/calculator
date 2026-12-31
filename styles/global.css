@@ -1,0 +1,21 @@
+.container {
+  padding-top: 12px;
+}
+
+.calculator-main {
+  border: 1px solid black;
+  padding: 12px;
+  border-radius: 4px;
+}
+
+.row {
+  margin-bottom: 8px;
+}
+
+.btn {
+  font-size: 16px;
+}
+
+.input-group {
+  width: 100%;
+}
